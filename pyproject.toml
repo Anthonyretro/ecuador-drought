@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ecuador-drought"
+version = "1.0.0"
+description = "Reproducible meteorological drought forecasting in Ecuador"
+readme = "README.md"
+license = "BSD-3-Clause"
+license-files = ["LICENSE"]
+requires-python = ">=3.12,<3.13"
+dependencies = ["numpy", "pandas", "pyarrow", "scipy", "scikit-learn", "threadpoolctl"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+ecuador_drought = ["*.R"]

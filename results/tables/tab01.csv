@@ -1,0 +1,5 @@
+stage,SPI stations,SPEI stations,criterion
+Daily quality screening,193,,Subdaily and daily observation checks
+Station exclusion,192,,Recorded daily quality-control exclusion
+Monthly coverage filter,183,41,The water-balance network requires precipitation and both temperature extremes
+Regional assignment,181,40,Stations with valid regional membership

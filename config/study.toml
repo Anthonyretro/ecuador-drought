@@ -1,0 +1,99 @@
+[study]
+seed = 20260513
+indices = ["SPI", "SPEI"]
+scales = [3, 6, 12]
+leads = [1, 3, 6]
+regions = 8
+period_start = 1985-01-01
+training_end = 2010-12-01
+test_start = 2011-01-01
+test_end = 2015-12-01
+selection_start = 2005-01-01
+selection_end = 2010-01-01
+sarimax_target_lag = 7
+
+[sarima]
+exogenous_candidates = ["oni", "nino34_ersstv5", "dmi", "tna"]
+early_second_end = 2001-01-01
+absolute_guard = 6.0
+fit_iterations = 200
+
+[study.folds]
+fold_1 = [1996-01-01, 1998-12-01]
+fold_2 = [1999-01-01, 2001-12-01]
+fold_3 = [2002-01-01, 2004-12-01]
+fold_4 = [2005-01-01, 2007-12-01]
+fold_5 = [2008-01-01, 2010-12-01]
+
+[features]
+index_scales = [1, 3, 6, 12]
+history_months = [12, 24]
+climate_lags = 12
+climate_series = ["oni", "nino12_ersstv5", "nino34_ersstv5", "soi", "mei_v2", "pdo", "dmi", "tna"]
+tree_index_lags = 12
+tree_one_month_lags = 3
+tree_climate_lags = 6
+
+[networks]
+SPI = {source = "spi_precipitacion", input_stations = 183, mapped_stations = 181}
+SPEI = {source = "spei_hargreaves", input_stations = 41, mapped_stations = 40}
+
+[observations]
+daily_missing_limit = 0.25
+daily_min_readings = 3
+rain_limits = [0.0, 400.0]
+mean_temperature_limits = [-20.0, 50.0]
+max_temperature_limits = [-5.0, 50.0]
+min_temperature_limits = [-15.0, 40.0]
+thermal_tolerance = 0.2
+observation_hours = [7, 13, 19]
+hour_tolerance = 2.0
+timezone = "America/Guayaquil"
+max_missing_days = 5
+max_consecutive_missing_days = 3
+max_missing_month_fraction = 0.25
+# This daily quality-control exclusion was recorded in the study.
+excluded_rain_stations = ["M0465"]
+
+[indices]
+min_values = 20
+probability_floor = 0.000001
+spi_families = ["gamma", "lognormal", "weibull"]
+spei_families = ["logistic", "normal", "pearson3", "loglogistic"]
+
+[regionalization]
+excluded_stations = ["M0191", "M0192", "M0508", "M0221"]
+correlation_limit = 0.80
+pca_variance = 0.90
+stability_repeats = 80
+stability_feature_share = 0.80
+mixture_stability_repeats = 40
+mixture_covariance = "spherical"
+mixture_regularization = 0.0001
+affinity_distance_quantile = 0.95
+affinity_distance_buffer = 1.25
+affinity_margin_high = 0.30
+affinity_margin_medium = 0.12
+coordinate_buffer_degrees = 0.75
+elevation_buffer_metres = 500
+
+[confirmatory]
+bootstrap_reps = 10000
+block_lengths = [12, 24, 36]
+alpha = 0.05
+equivalence_margin = 0.02
+hac_lags = [11, 23]
+# Some archived model targets were saved in single precision.
+target_tolerance = 0.0000002
+
+[published]
+# Values shown in the manuscript. Keep the indicated printed precision.
+global_sarima_rmse = "0.705"
+global_stacking_rmse = "0.661"
+memory_skill_share_percent = "90.5"
+observed_window_e5_rmse = "0.510"
+observed_window_damped_rmse = "0.583"
+observed_window_e5_rmse_reduction_percent = "12.6"
+observed_window_e5_holm_p = "0.011"
+regional_pair_count = "112"
+regional_detected_pairs = "0"

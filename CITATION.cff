@@ -1,0 +1,26 @@
+cff-version: "1.2.0"
+message: "If you use this software, please cite this version of the study code."
+type: software
+title: "Multiscale meteorological drought forecasting in Ecuador"
+version: "1.0.0"
+date-released: "2026-12-27"
+doi: "10.5281/zenodo.25677041"
+license: BSD-3-Clause
+repository-code: "https://github.com/Anthonyretro/ecuador-drought"
+contact:
+  - family-names: "Guamán Mendoza"
+    given-names: "Anthony"
+    email: "anthony.guaman@ucuenca.edu.ec"
+authors:
+  - family-names: "Guamán Mendoza"
+    given-names: "Anthony"
+    affiliation: "Universidad de Cuenca, Ecuador"
+    orcid: "https://orcid.org/0009-0005-0204-7536"
+  - family-names: "Zhiña"
+    given-names: "Darío"
+    affiliation: "Universidad de Cuenca, Ecuador"
+    orcid: "https://orcid.org/0000-0001-9556-4025"
+  - family-names: "Avilés"
+    given-names: "Alex"
+    affiliation: "Universidad de Cuenca, Ecuador"
+    orcid: "https://orcid.org/0000-0001-9278-5738"

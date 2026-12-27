@@ -1,0 +1,5 @@
+index_variant,regime,observed,predicted,cases
+reference,none,9,0,2880
+reference,partial,9,0,5760
+restricted_fit,none,27,0,2880
+restricted_fit,partial,30,1,5760

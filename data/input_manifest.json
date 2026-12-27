@@ -1,0 +1,476 @@
+{
+ "routes": {
+  "corrected_indices": [
+   "corrected_station_indices",
+   "corrected_station_regions",
+   "climate_indices"
+  ],
+  "corrected_regional_context": [
+   "corrected_station_regions",
+   "climate_indices"
+  ],
+  "indices": [
+   "station_indices",
+   "station_regions",
+   "climate_indices"
+  ],
+  "observations": [
+   "precipitation",
+   "temperature_instant",
+   "temperature_max",
+   "temperature_min",
+   "station_metadata"
+  ],
+  "maps": [
+   "country_boundaries"
+  ],
+  "relief": [
+   "copernicus_relief"
+  ],
+  "external_support": [
+   "precipitation",
+   "temperature_max",
+   "temperature_min"
+  ],
+  "corrected_observations": [
+   "precipitation",
+   "temperature_instant",
+   "temperature_max",
+   "temperature_min",
+   "station_metadata",
+   "climate_indices",
+   "curation_decisions"
+  ],
+  "corrected_curated_checkpoint": [
+   "corrected_curated_rain_spi",
+   "corrected_curated_rain_spei",
+   "corrected_curated_mean_temperature",
+   "corrected_curated_max_temperature",
+   "corrected_curated_min_temperature",
+   "station_metadata"
+  ],
+  "daily_checkpoint": [
+   "daily_rain",
+   "daily_mean_temperature",
+   "daily_max_temperature",
+   "daily_min_temperature"
+  ],
+  "curated_checkpoint": [
+   "curated_rain_spi",
+   "curated_rain_spei",
+   "curated_mean_temperature",
+   "curated_max_temperature",
+   "curated_min_temperature",
+   "station_metadata"
+  ],
+  "regional_context": [
+   "station_regions",
+   "climate_indices"
+  ],
+  "historical_curation": [
+   "curation_context",
+   "station_metadata",
+   "homogenized_rain_spi",
+   "homogenized_rain_spei",
+   "homogenized_mean_temperature",
+   "homogenized_max_temperature",
+   "homogenized_min_temperature"
+  ]
+ },
+ "inputs": {
+  "corrected_station_indices": {
+   "path": "corrected/station_indices.parquet",
+   "format": "parquet",
+   "source": "Monthly station SPI and SPEI calculated with the corrected calendar and outlier review",
+   "units": "Dimensionless standard scores",
+   "coverage": "1985-01 to 2015-12",
+   "rows": 333312,
+   "columns": ["index", "scale", "station", "month", "value"],
+   "sha256": "3737d86fd1efef993d0dc6c026ec4a4cb2dd51fed18530670db7c66e51929979"
+  },
+  "corrected_station_regions": {
+   "path": "corrected/station_regions.parquet",
+   "format": "parquet",
+   "source": "Climate regionalization based on the corrected monthly station series",
+   "units": "Coordinates in degrees and elevation in metres",
+   "rows": 221,
+   "columns": ["index", "station", "region", "assignment", "affinity_confidence", "uncertain_region"],
+   "sha256": "ffdb98ee9fb4656b582d8a8a600371b56218581f164f5d9b90ee3b2143977543"
+  },
+  "station_indices": {
+   "path": "indices/station_indices.parquet",
+   "format": "parquet",
+   "source": "Monthly station SPI and SPEI",
+   "units": "Dimensionless standard scores",
+   "coverage": "1985-01 to 2015-12",
+   "sha256": "04c668dbce1e7e9205f2bd1a0817804b9e4200a9e783885d5b6499e3bcd22200",
+   "rows": 333312,
+   "columns": [
+    "fecha",
+    "indice",
+    "escala",
+    "estacion",
+    "valor_indice"
+   ],
+   "key": [
+    "indice",
+    "escala",
+    "estacion",
+    "fecha"
+   ]
+  },
+  "station_regions": {
+   "path": "indices/station_regions.parquet",
+   "format": "parquet",
+   "source": "Bietapic climate regionalization of the study networks",
+   "units": "Coordinates in degrees and elevation in metres",
+   "coverage": "Network used in 1985-2015",
+   "sha256": "b2ab77668b62748db15c9c78d729fcb39385365be7cc54f73079e0a6ba2b5131",
+   "rows": 221,
+   "columns": [
+    "codigo",
+    "red_uso",
+    "region_bietapica"
+   ],
+   "key": [
+    "red_uso",
+    "codigo"
+   ]
+  },
+  "climate_indices": {
+   "path": "indices/climate_indices.parquet",
+   "format": "parquet",
+   "source": "NOAA monthly archive used by the study",
+   "units": "Native index units",
+   "coverage": "1985-01 to 2015-12",
+   "sha256": "2a2a6e4ecac1517fa93fb5e180229b68d0e39b0149727fb83251fbffef036832",
+   "rows": 372,
+   "columns": [
+    "fecha",
+    "oni",
+    "nino12_ersstv5",
+    "nino34_ersstv5",
+    "soi",
+    "mei_v2",
+    "pdo",
+    "dmi",
+    "tna"
+   ],
+   "key": [
+    "fecha"
+   ]
+  },
+  "precipitation": {
+   "path": "observations/precipitation.parquet",
+   "format": "parquet",
+   "source": "INAMHI precipitation snapshot",
+   "units": "Millimetres per source interval",
+   "coverage": "Archived observational snapshot",
+   "sha256": "acfdb6c6d9a236f88cdfcb8fddfde1f530a4db18227358e27ce21d3f786d1f74",
+   "rows": 102222
+  },
+  "temperature_instant": {
+   "path": "observations/temperature_instant.parquet",
+   "format": "parquet",
+   "source": "INAMHI instantaneous temperature snapshot",
+   "units": "Degrees Celsius",
+   "coverage": "Archived observational snapshot",
+   "sha256": "33eb6e1ffa738af1f3ba68c7c31782848d552acc55c99d9aea65212692928e6d",
+   "rows": 92269
+  },
+  "temperature_max": {
+   "path": "observations/temperature_max.parquet",
+   "format": "parquet",
+   "source": "INAMHI maximum temperature snapshot",
+   "units": "Degrees Celsius",
+   "coverage": "Archived observational snapshot",
+   "sha256": "7560d5e5d74808c17ebdc09c0135231a8a1d12125960d4d41da9b869cba1cc8f",
+   "rows": 31778
+  },
+  "temperature_min": {
+   "path": "observations/temperature_min.parquet",
+   "format": "parquet",
+   "source": "INAMHI minimum temperature snapshot",
+   "units": "Degrees Celsius",
+   "coverage": "Archived observational snapshot",
+   "sha256": "fef415bd7e6b43a489d1159577276020ed00ae2724c4321a6f11ff9b6bfcf924",
+   "rows": 30357
+  },
+  "station_metadata": {
+   "path": "observations/station_metadata.csv",
+   "format": "csv",
+   "source": "INAMHI original station metadata",
+   "units": "Coordinates and elevation in source units",
+   "coverage": "Study network archive",
+   "sha256": "5e6e362dd554fd6c7a69233d12f40fbc42f4beb70d98c852d0147999efa74896"
+  },
+  "homogenized_rain_spi": {
+   "path": "historical_curation/rain_spi.parquet",
+   "format": "parquet",
+   "source": "Authorized historically dated Climatol checkpoint before outlier curation",
+   "units": "mm/month",
+   "coverage": "1985-01 to 2015-12",
+   "rows": 372,
+   "columns": ["fecha_hora_local", "fecha_hora_utc"],
+   "sha256": "d14ea6ebbbc4a0f4c2e56dd0fe2ca4e450bfa39896fefd3d9be1526439ccb4f0"
+  },
+  "homogenized_rain_spei": {
+   "path": "historical_curation/rain_spei.parquet",
+   "format": "parquet",
+   "source": "Authorized historically dated Climatol checkpoint before outlier curation",
+   "units": "mm/month",
+   "coverage": "1985-01 to 2015-12",
+   "rows": 372,
+   "columns": ["fecha_hora_local", "fecha_hora_utc"],
+   "sha256": "cf67b055b5381394da1980c24dd2557cce208aa589945084b85413ebdf695109"
+  },
+  "homogenized_mean_temperature": {
+   "path": "historical_curation/mean_temperature.parquet",
+   "format": "parquet",
+   "source": "Authorized historically dated Climatol checkpoint before outlier curation",
+   "units": "Degrees Celsius",
+   "coverage": "1985-01 to 2015-12",
+   "rows": 372,
+   "columns": ["fecha_hora_local", "fecha_hora_utc"],
+   "sha256": "5218ee4310158079e424874a0eacc1ead76b15970999f95ca02b0a6a1775d55d"
+  },
+  "homogenized_max_temperature": {
+   "path": "historical_curation/max_temperature.parquet",
+   "format": "parquet",
+   "source": "Authorized historically dated Climatol checkpoint before outlier curation",
+   "units": "Degrees Celsius",
+   "coverage": "1985-01 to 2015-12",
+   "rows": 372,
+   "columns": ["fecha_hora_local", "fecha_hora_utc"],
+   "sha256": "22077741db766e629bbce3132a8cd6d557fdfd88639b46f44f513da369c423e0"
+  },
+  "homogenized_min_temperature": {
+   "path": "historical_curation/min_temperature.parquet",
+   "format": "parquet",
+   "source": "Authorized historically dated Climatol checkpoint before outlier curation",
+   "units": "Degrees Celsius",
+   "coverage": "1985-01 to 2015-12",
+   "rows": 372,
+   "columns": ["fecha_hora_local", "fecha_hora_utc"],
+   "sha256": "931f752784506b077c0cb3843b404c8093ca703f24db757b8c4a8d1a5d52ceb8"
+  },
+  "curation_context": {
+   "path": "observations/curation_context.csv",
+   "format": "csv",
+   "source": "Historical monthly outlier curation context",
+   "units": "Native variables and diagnostics",
+   "coverage": "1985-01 to 2015-12",
+   "sha256": "474f4d54afc7b7675210e71beb99a2ea18f0e341681ca63fed158abd4b70b45e"
+  },
+  "country_boundaries": {
+   "path": "maps/natural_earth_admin0_10m.zip",
+   "format": "zip",
+   "source": "Natural Earth Admin 0 countries at 1:10m, version 5.1.1",
+   "units": "WGS 84 geographic coordinates",
+   "coverage": "Archived worldwide layer",
+   "sha256": "ce1ac7036499a0edd641fbc093cd209a98f96a49d2eca8480aaacad35138a7f6"
+  },
+  "copernicus_relief": {
+   "path": "maps/ecuador_continental_glo30_2024_1_250m.tif",
+   "format": "geotiff",
+   "source": "Copernicus GLO-30 elevation exported at 250 m with scripts/export_ecuador_relief_gee.js",
+   "units": "Metres",
+   "coverage": "Continental Ecuador, collection version 2024_1",
+   "sha256": "a79904e34a5fd8b0d909366d000538195c7b4c3d776361aee0310b04f3c83592"
+  },
+  "curation_decisions": {
+   "path": "corrected/curation_decisions.csv",
+   "format": "csv",
+   "source": "Review of the station-month flags for the original calendar",
+   "coverage": "1985-01 to 2015-12",
+   "rows": 277,
+   "columns": ["variable", "station", "month", "action", "reason"],
+   "sha256": "bfba1dc3faa0a93babc70d77951ffd8a3d5531fc22fac8520bc049657eef38a4"
+  },
+  "corrected_curated_rain_spi": {
+   "path": "corrected/curated_rain_spi.parquet",
+   "format": "parquet",
+   "source": "Authorized monthly Climatol series with original calendar and reviewed flags",
+   "units": "mm/month",
+   "coverage": "1985-01 to 2015-12",
+   "rows": 372,
+   "columns": ["month"],
+   "sha256": "8a021922eb24df206eb4bf0a64fdc968f4ab9d325317c90629082867e817e3a9"
+  },
+  "corrected_curated_rain_spei": {
+   "path": "corrected/curated_rain_spei.parquet",
+   "format": "parquet",
+   "source": "Authorized monthly Climatol series with original calendar and reviewed flags",
+   "units": "mm/month",
+   "coverage": "1985-01 to 2015-12",
+   "rows": 372,
+   "columns": ["month"],
+   "sha256": "e57f81736623e7588f16356fc82657187bf16240674c1c3aaa113bd3d0d9e844"
+  },
+  "corrected_curated_mean_temperature": {
+   "path": "corrected/curated_mean_temperature.parquet",
+   "format": "parquet",
+   "source": "Authorized monthly Climatol series with original calendar and reviewed flags",
+   "units": "Degrees Celsius",
+   "coverage": "1985-01 to 2015-12",
+   "rows": 372,
+   "columns": ["month"],
+   "sha256": "104ebaffba1fa3e1c5e57ea90bd124dbfe2edc0d1957ecf853526d8a476a05c8"
+  },
+  "corrected_curated_max_temperature": {
+   "path": "corrected/curated_max_temperature.parquet",
+   "format": "parquet",
+   "source": "Authorized monthly Climatol series with original calendar and reviewed flags",
+   "units": "Degrees Celsius",
+   "coverage": "1985-01 to 2015-12",
+   "rows": 372,
+   "columns": ["month"],
+   "sha256": "53b93a655f4884e2f8068c60afb97bd37e8d78892c001f346d539f84b9c2d118"
+  },
+  "corrected_curated_min_temperature": {
+   "path": "corrected/curated_min_temperature.parquet",
+   "format": "parquet",
+   "source": "Authorized monthly Climatol series with original calendar and reviewed flags",
+   "units": "Degrees Celsius",
+   "coverage": "1985-01 to 2015-12",
+   "rows": 372,
+   "columns": ["month"],
+   "sha256": "be822167ab58abea15de3506d5076438b59b4b910e2746131a1bcf5efbf143b6"
+  },
+  "daily_rain": {
+   "path": "daily_checkpoint/daily_rain.parquet",
+   "format": "parquet",
+   "source": "Authorized study checkpoint",
+   "units": "mm/day",
+   "coverage": "1985 to 2015",
+   "sha256": "4d2a8e94484b66b4a37f50d5ca04bd7029e70360e609134606c971c897487441",
+   "rows": 11322,
+   "columns": [
+    "fecha"
+   ],
+   "key": [
+    "fecha"
+   ]
+  },
+  "daily_mean_temperature": {
+   "path": "daily_checkpoint/daily_mean_temperature.parquet",
+   "format": "parquet",
+   "source": "Authorized study checkpoint",
+   "units": "Degrees Celsius",
+   "coverage": "1985 to 2015",
+   "sha256": "6d87d8f6d1950cea9071a01ea041586de2b654ff5f7aa795c214840f1dc461da",
+   "rows": 11322,
+   "columns": [
+    "fecha"
+   ],
+   "key": [
+    "fecha"
+   ]
+  },
+  "daily_max_temperature": {
+   "path": "daily_checkpoint/daily_max_temperature.parquet",
+   "format": "parquet",
+   "source": "Authorized study checkpoint",
+   "units": "Degrees Celsius",
+   "coverage": "1985 to 2015",
+   "sha256": "313e00e4aa67604a212db255e6ea18bdb0ae1bca286d1efafb46c3d3209add37",
+   "rows": 11321,
+   "columns": [
+    "fecha"
+   ],
+   "key": [
+    "fecha"
+   ]
+  },
+  "daily_min_temperature": {
+   "path": "daily_checkpoint/daily_min_temperature.parquet",
+   "format": "parquet",
+   "source": "Authorized study checkpoint",
+   "units": "Degrees Celsius",
+   "coverage": "1985 to 2015",
+   "sha256": "2c51665257fb0c993378a0f5a13eff25028bb8ea151fc2c2035f2e781a04c635",
+   "rows": 11321,
+   "columns": [
+    "fecha"
+   ],
+   "key": [
+    "fecha"
+   ]
+  },
+  "curated_rain_spi": {
+   "path": "curated_checkpoint/curated_rain_spi.parquet",
+   "format": "parquet",
+   "source": "Authorized study checkpoint",
+   "units": "mm/month",
+   "coverage": "1985 to 2015",
+   "sha256": "8e0e9c42098ce0f17cb5047f5ad9f8fe109ed3db22287f449f05ef0718869ded",
+   "rows": 372,
+   "columns": [
+    "fecha_hora_local"
+   ],
+   "key": [
+    "fecha_hora_local"
+   ]
+  },
+  "curated_rain_spei": {
+   "path": "curated_checkpoint/curated_rain_spei.parquet",
+   "format": "parquet",
+   "source": "Authorized study checkpoint",
+   "units": "mm/month",
+   "coverage": "1985 to 2015",
+   "sha256": "2d0b0aba522d7c986fbba744d416c4eab598afa1f5a0ac4f7b7f37978767a9a8",
+   "rows": 372,
+   "columns": [
+    "fecha_hora_local"
+   ],
+   "key": [
+    "fecha_hora_local"
+   ]
+  },
+  "curated_mean_temperature": {
+   "path": "curated_checkpoint/curated_mean_temperature.parquet",
+   "format": "parquet",
+   "source": "Authorized study checkpoint",
+   "units": "Degrees Celsius",
+   "coverage": "1985 to 2015",
+   "sha256": "7eeaa542df9e2346d496136dbcd5fab152bbfd89af39e2df4a10f26612e0b42d",
+   "rows": 372,
+   "columns": [
+    "fecha_hora_local"
+   ],
+   "key": [
+    "fecha_hora_local"
+   ]
+  },
+  "curated_max_temperature": {
+   "path": "curated_checkpoint/curated_max_temperature.parquet",
+   "format": "parquet",
+   "source": "Authorized study checkpoint",
+   "units": "Degrees Celsius",
+   "coverage": "1985 to 2015",
+   "sha256": "1a83272ae1012b1fd10408c39035a68257b0b8d198e232bc62cc69cfb0e04e8f",
+   "rows": 372,
+   "columns": [
+    "fecha_hora_local"
+   ],
+   "key": [
+    "fecha_hora_local"
+   ]
+  },
+  "curated_min_temperature": {
+   "path": "curated_checkpoint/curated_min_temperature.parquet",
+   "format": "parquet",
+   "source": "Authorized study checkpoint",
+   "units": "Degrees Celsius",
+   "coverage": "1985 to 2015",
+   "sha256": "07b3568d45784b03bfc65c2d2e866d0ef0498589f9cc0fa0666c45efdb36dbc0",
+   "rows": 372,
+   "columns": [
+    "fecha_hora_local"
+   ],
+   "key": [
+    "fecha_hora_local"
+   ]
+  }
+ }
+}

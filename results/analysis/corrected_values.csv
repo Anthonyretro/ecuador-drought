@@ -1,0 +1,14 @@
+quantity,calculated,expected,absolute_tolerance,difference,matches
+e5_coverage95_spei,0.91875,0.91875,1e-08,0.0,True
+e5_coverage95_spi,0.9381944444444444,0.9381944444444444,1e-08,0.0,True
+global_sarima_rmse,0.6649044355964556,0.6649044355964556,1e-08,0.0,True
+global_stacking_rmse,0.6327539248854758,0.6327539248854758,1e-08,0.0,True
+memory_skill_share_percent,85.44186002494274,85.44186002494274,1e-08,0.0,True
+observed_window_damped_rmse,0.5722259721607,0.5722259721607,1e-08,0.0,True
+observed_window_e5_holm_p,0.010798920107989201,0.0107989201079892,1e-08,1.734723475976807e-18,True
+observed_window_e5_rmse,0.49179403548358125,0.4917940354835812,1e-08,5.551115123125783e-17,True
+observed_window_e5_rmse_reduction_percent,14.055974490883616,14.055974490883616,1e-08,0.0,True
+regional_detected_pairs_no_overlap,0.0,0.0,0.0,0.0,True
+regional_detected_pairs_partial_overlap,1.0,1.0,0.0,0.0,True
+regional_pairs_no_overlap,56.0,56.0,0.0,0.0,True
+regional_pairs_partial_overlap,56.0,56.0,0.0,0.0,True

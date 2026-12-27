@@ -1,0 +1,41 @@
+original,published
+Subdaily and daily observation checks,Checks on subdaily and daily observations
+Recorded daily quality-control exclusion,Exclusion recorded during daily quality control
+The water-balance network requires precipitation and both temperature extremes,The SPEI network also requires daily maximum and minimum temperature
+Stations with valid regional membership,Stations assigned to one of the regions
+Retrospective homogenization and gap filling,Retrospective imputation and homogenization
+Reference fit uses full observation record,The reference fit uses the complete record
+Fit using the training-period regional series,Mean and standard deviation of the training period
+Expanding validation,Expanding-window blocks
+Training target ends before the accumulation embargo,Training targets end before the embargo of each block
+Training ends before both the embargo and the first issue date,Training targets end before the embargo and before the first issue date
+Registered predictor lags relative to issue or target date,Fixed lags behind the issue month or the target month
+Selection residuals,Residuals of the selection period
+Regional residual support precedes confirmation,Regional residuals precede the confirmation period
+Ward and k-means,Two-stage partition (Ward and k-means)
+"Average regional mean squared errors within a configuration, take the root, then average across configurations","Average the regional mean squared errors of a configuration, take the square root, then average across configurations"
+Main article comparison,Main comparisons of the article
+Take the root of mean squared error over all forecast rows,Take the square root of the mean squared error over all forecasts
+Summary across all forecasts,Overall summary
+Mean test cell RMSE,"Mean cell RMSE, test"
+Average the RMSE of the regional series and lead cells,Average the RMSE of every regional series and lead
+Mean validation cell RMSE,"Mean cell RMSE, validation"
+Average the cell RMSE within each validation block,Average the RMSE of every regional series and lead within each block
+Validation ranks and wins,Model ranks in validation
+Mean entirely future series RMSE,"Mean series RMSE, entirely future windows"
+Average RMSE across regional series with entirely future target windows,Average the RMSE of the regional series whose target window is entirely future
+Regional regression in the decomposition,Regional regressions behind the skill budget
+Take the root of the equally weighted regional mean squared errors per configuration,Take the square root of the mean squared error of a configuration with equal weight for every region
+Regional evaluation on common cases,Regional evaluation on common cases
+SARIMA / SARIMAX,SARIMA(X)
+Akaike information criterion for orders and exogenous series. Seven-month lag to target. 14 SARIMAX series.,Orders and climate regressors chosen with the Akaike information criterion. Regressors lag the target month by seven months. 14 series kept climate regressors.
+Same lag and order criteria. Select the variant in folds 1 and 2. 15 SARIMAX series.,Same lag and order criteria. Variant chosen in blocks 1 and 2. 15 series kept climate regressors.
+"400 trees, maximum depth 15 and minimum leaf size 5","400 trees, maximum depth of 15, and minimum leaf size of 5"
+18 studies of 30 trials in validation folds 3–5,"18 searches of 30 trials, one per configuration, in blocks 3 to 5"
+Six sampled combinations per configuration in folds 1 and 2,Six random combinations per configuration in blocks 1 and 2
+18 studies of 25 trials in folds 4 and 5 with an internal early stopping period,"18 searches of 25 trials, one per configuration, in blocks 4 and 5, with an internal early-stopping period"
+Select among six rules using leave-one-fold-out validation,"One of six rules per configuration, chosen by leaving one block out"
+Nine registered recipes with chronological meta-learning,"Nine recipes fixed in advance, with weights learned in chronological order"
+Regional ridge,Regional ridge regression
+Outside this benchmark,Not part of this benchmark
+"Memory and seasonality, climate indices, and interactions of region with the Oceanic Niño Index","Memory and seasonality, climate indices, and interactions between region and the Oceanic Niño Index"

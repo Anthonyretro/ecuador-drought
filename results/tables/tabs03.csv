@@ -1,0 +1,7 @@
+family,global benchmark and attribution,confirmatory comparison
+SARIMA / SARIMAX,Akaike information criterion for orders and exogenous series. Seven-month lag to target. 14 SARIMAX series.,Same lag and order criteria. Select the variant in folds 1 and 2. 15 SARIMAX series.
+Random forest,Fixed hyperparameters,"400 trees, maximum depth 15 and minimum leaf size 5"
+CatBoost and LightGBM,18 studies of 30 trials in validation folds 3–5,Six sampled combinations per configuration in folds 1 and 2
+LSTM,18 studies of 25 trials in folds 4 and 5 with an internal early stopping period,Six sampled combinations per configuration in folds 1 and 2
+Ensembles,Select among six rules using leave-one-fold-out validation,Nine registered recipes with chronological meta-learning
+Regional ridge,Outside this benchmark,"Memory and seasonality, climate indices, and interactions of region with the Oceanic Niño Index"

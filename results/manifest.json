@@ -1,0 +1,399 @@
+{
+  "study_version": "corrected",
+  "license": "CC-BY-4.0",
+  "description": "Derived results of the study. They contain no station observations and no index series.",
+  "files": {
+    "figure_data/fig01_stations.csv": {
+      "sha256": "4520e8d6ee4d1f57f2a1516041d056bcc97e8fdfee2b2c84fe804a3b23a2e60b",
+      "rows": 221,
+      "notebook": "11",
+      "content": "Stations of the regional networks, with region and rounded coordinates",
+      "used_in": "Fig. 2"
+    },
+    "figure_data/fig01_support.csv": {
+      "sha256": "78d359e2ee2f85b2a360071dc20fc8fa0872828a682883e12c245bf6cccd604d",
+      "rows": 16,
+      "notebook": "11",
+      "content": "Stations by index and region",
+      "used_in": "Fig. 2"
+    },
+    "figure_data/fig01_calendar.csv": {
+      "sha256": "101967f71eaef36713a206b01f39f62b0c7b26b5021ce8398b49aed06f184c39",
+      "rows": 8,
+      "notebook": "11",
+      "content": "Target-month limits of each period",
+      "used_in": "Fig. 2"
+    },
+    "figure_data/fig02_windows.csv": {
+      "sha256": "66a952a6d1f156b7e48cee60e3b608a08b0c2863644c61c015ab8d4beb85aaa6",
+      "rows": 9,
+      "notebook": "11",
+      "content": "Observed fraction by scale and lead",
+      "used_in": "Figs. 1 and 3 and the graphical abstract"
+    },
+    "figure_data/fig02_scores.csv": {
+      "sha256": "6043b117de1e3c17e7d23b9bc59caf9f82e48c5ebbe23bc5d8b154babcec5399",
+      "rows": 54,
+      "notebook": "11",
+      "content": "Global benchmark scores by observed fraction",
+      "used_in": "Fig. 3"
+    },
+    "figure_data/fig04_scores.csv": {
+      "sha256": "5ea394bce28de5916b49f1bbfd66193ad01730e78366d3a208d5e37ece9fdb5e",
+      "rows": 80,
+      "notebook": "11",
+      "content": "Canonical RMSE of the candidates in selection and confirmation",
+      "used_in": "Fig. S4 and the graphical abstract"
+    },
+    "figure_data/fig05_contrasts.csv": {
+      "sha256": "dced4b8e75182289594d741c22c29727d8db5bad3de1ae0b5011da90ae4f6767",
+      "rows": 12,
+      "notebook": "11",
+      "content": "Paired contrasts with damped persistence",
+      "used_in": "Fig. 5"
+    },
+    "figure_data/fig05_correlations.csv": {
+      "sha256": "9874dd74212354e92925a1ce9f0629ef07ef435b2edb91af58911619b65e122f",
+      "rows": 20,
+      "notebook": "11",
+      "content": "Correlations between base model errors",
+      "used_in": "Fig. 5"
+    },
+    "figure_data/fig05_weights.csv": {
+      "sha256": "071c741cb274322426d2acbd859a9052f707dc06645ddda0347280902c7e99f9",
+      "rows": 90,
+      "notebook": "11",
+      "content": "Convex weights of the ensembles",
+      "used_in": "Fig. 5"
+    },
+    "figure_data/fig06_permutation.csv": {
+      "sha256": "759ce4bc21cd59be7e205e76d2e5705273e3e75868fabd32af0418bc1500cb7e",
+      "rows": 18,
+      "notebook": "11",
+      "content": "Change in RMSE after permuting groups of inputs",
+      "used_in": "Fig. 7"
+    },
+    "figure_data/fig06_ablation.csv": {
+      "sha256": "d9e72d383aaf0751696c2511bc89310c87d0fca790b60d77bd0430d605a65618",
+      "rows": 12,
+      "notebook": "11",
+      "content": "Change in RMSE after removing climate inputs",
+      "used_in": "Fig. 7"
+    },
+    "figure_data/fig07_atlas.csv": {
+      "sha256": "7b47ec1ee5c867bb9790f62c7a7ea08208e0365091e1137b6ba650adfdc9b698",
+      "rows": 288,
+      "notebook": "11",
+      "content": "Regional scores and adjusted detections by configuration",
+      "used_in": "Fig. 8"
+    },
+    "figure_data/fig07_support.csv": {
+      "sha256": "78d359e2ee2f85b2a360071dc20fc8fa0872828a682883e12c245bf6cccd604d",
+      "rows": 16,
+      "notebook": "11",
+      "content": "Stations by index and region",
+      "used_in": "Fig. 8"
+    },
+    "figure_data/fig08_locations.csv": {
+      "sha256": "4520e8d6ee4d1f57f2a1516041d056bcc97e8fdfee2b2c84fe804a3b23a2e60b",
+      "rows": 221,
+      "notebook": "11",
+      "content": "Stations of the regional networks, with region and rounded coordinates",
+      "used_in": "Fig. S10"
+    },
+    "figure_data/fig08_skill.csv": {
+      "sha256": "446c3fb5821deb9dda7b6769890c82e0645215ce649576ea3d37e68c8d48a3b5",
+      "rows": 32,
+      "notebook": "11",
+      "content": "Regional ensemble skill relative to damped persistence",
+      "used_in": "Fig. S10"
+    },
+    "figure_data/fig08_confidence.csv": {
+      "sha256": "605444db688f1d0bf3f2d9d7c1a27e1a486cd3f1ced2a20cdb3dd71a3398a278",
+      "rows": 70,
+      "notebook": "11",
+      "content": "Station skill by assignment confidence",
+      "used_in": "Fig. S10"
+    },
+    "figure_data/fig09_episodes.csv": {
+      "sha256": "4aa7c272640f6455b3e13ba0b88f7f97c32518d3d8843c50d31f7877910186d6",
+      "rows": 40,
+      "notebook": "11",
+      "content": "Episode counts and detection measures",
+      "used_in": "Fig. 9"
+    },
+    "figure_data/fig09_probability.csv": {
+      "sha256": "bf17ed50ac9ed735a169d13da73c1e4120a6f10ebe82a420eb6cb8a559f64e18",
+      "rows": 20,
+      "notebook": "11",
+      "content": "Scores and coverage of the empirical predictive distributions",
+      "used_in": "Fig. 9"
+    },
+    "figure_data/figs01_regions.csv": {
+      "sha256": "a2652a4e81bda959b1769a58979b997cd2116c29ea3f88cfc836f7f8ed2b172b",
+      "rows": 120,
+      "notebook": "11",
+      "content": "Station groups under the three partitions",
+      "used_in": "Fig. S1"
+    },
+    "figure_data/figs02_projection.csv": {
+      "sha256": "890118b8a8447e63fad6d7bef54136f0174f7e4706de7e6741113fb12478ed57",
+      "rows": 229,
+      "notebook": "11",
+      "content": "Principal components of the affinity descriptors",
+      "used_in": "Fig. S2"
+    },
+    "figure_data/figs13_rmse.csv": {
+      "sha256": "1d430d6e6e1593a6bca859adfb5b6713c0adc111af24b2a4d29a8ecdc65cee0e",
+      "rows": 90,
+      "notebook": "11",
+      "content": "Mean regional RMSE by scale and lead",
+      "used_in": "Fig. S3"
+    },
+    "figure_data/figs03_scores.csv": {
+      "sha256": "5ea394bce28de5916b49f1bbfd66193ad01730e78366d3a208d5e37ece9fdb5e",
+      "rows": 80,
+      "notebook": "11",
+      "content": "Candidate skill in selection and confirmation",
+      "used_in": "Fig. S5"
+    },
+    "figure_data/figs11_permutation.csv": {
+      "sha256": "fd5392296e5b40fb8eedada499feabc7c58b093278b9d788fc4e43c4b5915971",
+      "rows": 64,
+      "notebook": "11",
+      "content": "Change in regional RMSE after permuting climate inputs",
+      "used_in": "Fig. S6"
+    },
+    "figure_data/figs12_effects.csv": {
+      "sha256": "a4b11752b59e5efb6073ae48f8102d9100b6090510c58e06139b14850b577a99",
+      "rows": 44,
+      "notebook": "11",
+      "content": "Accumulated local effects of four climate predictors",
+      "used_in": "Fig. S7"
+    },
+    "figure_data/figs14_conditional.csv": {
+      "sha256": "24697185614ebf5f538d8f9c9478897545e273c1e2f30e2c6bd7e26906604ea0",
+      "rows": 96,
+      "notebook": "11",
+      "content": "Regional ensemble skill by ENSO condition at issue time",
+      "used_in": "Fig. S8"
+    },
+    "figure_data/figs10_pairs.csv": {
+      "sha256": "c879de6f627db5d7eb37fe98b0e1943e6088dc11acad01fb40d4036f5cc6a7a8",
+      "rows": 112,
+      "notebook": "11",
+      "content": "Contrasts between pairs of regions",
+      "used_in": "Fig. S9"
+    },
+    "figure_data/figs09_scores.csv": {
+      "sha256": "0c4f736b10d003484ed413ae5c9035ad929f421768b80a470fa3164bf2cd586b",
+      "rows": 442,
+      "notebook": "11",
+      "content": "Station skill of the regional forecasts",
+      "used_in": "Fig. S11"
+    },
+    "figure_data/figs15_calibration.csv": {
+      "sha256": "2460f0faedf5cab5b211d904c458cc96cce4dad0622a91cfd63799c6036899d7",
+      "rows": 32,
+      "notebook": "11",
+      "content": "Regional coverage of the predictive intervals",
+      "used_in": "Fig. S12"
+    },
+    "figure_data/figs04_sensitivity.csv": {
+      "sha256": "0dd528b612a2a71356af05e45fd91bfa6d92ebcbe1ac55cb80b8b2cd4dd3ef3c",
+      "rows": 16,
+      "notebook": "11",
+      "content": "Scores under the full and restricted index fits",
+      "used_in": "Fig. S13"
+    },
+    "figure_data/figs05_stability.csv": {
+      "sha256": "7155839acf4df24f07112d451c78aede536e0ada864254b914484aa35cb8beaa",
+      "rows": 3,
+      "notebook": "11",
+      "content": "Agreement of the station assignments",
+      "used_in": "Fig. S14"
+    },
+    "figure_data/figs08_contrasts.csv": {
+      "sha256": "160c59be7e0b4f4aae2a28f0ae9879ea413793f511771e538c8852cb8db769ad",
+      "rows": 12,
+      "notebook": "11",
+      "content": "Adjusted detections by block length and family size",
+      "used_in": "Fig. S15"
+    },
+    "figure_data/figs06_extremes.csv": {
+      "sha256": "4976038f82c3465d37114eb0e3e99b0b4874592bc0a64e62e0eecaca0895b9bf",
+      "rows": 4,
+      "notebook": "11",
+      "content": "Observed and predicted cases at or below -2",
+      "used_in": "Fig. S16"
+    },
+    "figure_data/figs07_scores.csv": {
+      "sha256": "141d274dbadef5031a3e38b7804ffb322ec849c91c550e77aadb874d0760c69d",
+      "rows": 288,
+      "notebook": "11",
+      "content": "Regional skill in selection and confirmation",
+      "used_in": "Fig. S17"
+    },
+    "analysis/skill_decomposition.csv": {
+      "sha256": "cbb5c86eafe2bf6364b1b70ab688a3a7e32a1ed2c401788db80b31935dcce553",
+      "rows": 14,
+      "notebook": "04",
+      "content": "Mean configuration-level skill along the reference ladder",
+      "used_in": "Fig. 4 and the graphical abstract"
+    },
+    "analysis/ablation_inference.csv": {
+      "sha256": "7b8c46ede111e106b57b8fcdc95c05d4b7f700bd9ab8fc8258c8ee7daf2b038e",
+      "rows": 54,
+      "notebook": "07",
+      "content": "Validation tests of the climate ablations",
+      "used_in": "Graphical abstract"
+    },
+    "analysis/corrected_values.csv": {
+      "sha256": "7efd13c7df43170104c4b0bdcb944e451d70f885dd616fd2cbaad1bbc86521b0",
+      "rows": 13,
+      "notebook": "90",
+      "content": "Thirteen control quantities of the study",
+      "used_in": "Consistency check of notebook 99"
+    },
+    "analysis/test_contrasts.parquet": {
+      "sha256": "eb9a079881e24c7b7ecbee9c2ad51c0f530586fc85a19bb7b49ad52519fb6186",
+      "rows": 324,
+      "notebook": "05",
+      "content": "Paired contrasts between candidates in the test period",
+      "used_in": "Table S6"
+    },
+    "analysis/paired_contrasts.parquet": {
+      "sha256": "238ac89ef53bc0160f41193c1f73407e5d98f1fcc72fbdc38e8476da13189ecf",
+      "rows": 1200,
+      "notebook": "06",
+      "content": "Regional contrasts for three block lengths",
+      "used_in": "Table S9"
+    },
+    "observed_fraction/rmse_by_fraction.csv": {
+      "sha256": "85b460e9cb0b6e41fde04fce144ec1a60c872ae8283c7db661ee9f23e33920a0",
+      "rows": 12,
+      "notebook": "09",
+      "content": "RMSE and skill by observed fraction",
+      "used_in": "Text"
+    },
+    "observed_fraction/contrasts.csv": {
+      "sha256": "7a4849b1467323b13369ec45787fa138a371f8afa9f59730c4103ebc75422d80",
+      "rows": 42,
+      "notebook": "09",
+      "content": "Contrasts with damped persistence by observed fraction",
+      "used_in": "Fig. 6"
+    },
+    "observed_fraction/memory_curve.csv": {
+      "sha256": "098db2805d25d8000fe3d9da6d24377e9324faf5d94270e0a9a110541ff5b295",
+      "rows": 72,
+      "notebook": "09",
+      "content": "Skill of damped persistence at leads of 1 to 12 months",
+      "used_in": "Fig. 6"
+    },
+    "observed_fraction/drought_uses.csv": {
+      "sha256": "04d90e88a0e5c3b07b87de6610af3a3516653cbbe70136d34d6ea2283a213c4c",
+      "rows": 18,
+      "notebook": "09",
+      "content": "Application contexts and the contrasts that support them",
+      "used_in": "Table 3"
+    },
+    "observed_months/contrasts.csv": {
+      "sha256": "588825414be81d0c91444f980bfe4095ff74115e191a73311ab9e42c762d37f9",
+      "rows": 36,
+      "notebook": "10",
+      "content": "Contrasts with the observed-months regression",
+      "used_in": "Table S7"
+    },
+    "observed_months/by_fraction.csv": {
+      "sha256": "93be827b824210d2fed3f62d493006dfd684e6eaac11a9d118817f35fadd1bcd",
+      "rows": 12,
+      "notebook": "10",
+      "content": "Skill and contrasts by observed fraction",
+      "used_in": "Table S8"
+    },
+    "tables/tab01.csv": {
+      "sha256": "d3955023ceb4fe5cd5b6514a735f0615dacd7c3be94fccd1a63c424c5404ffa0",
+      "rows": 4,
+      "notebook": "11",
+      "content": "Station counts through screening and regional assignment",
+      "used_in": "Table S1"
+    },
+    "tables/tabs04.csv": {
+      "sha256": "8dae8d2dcbcfbe3b086e88f3f9ac10dfa16a7c5c23935601d8dcc3e675870b0d",
+      "rows": 7,
+      "notebook": "11",
+      "content": "Information used by each step of the workflow",
+      "used_in": "Table S2"
+    },
+    "tables/tabs02.csv": {
+      "sha256": "20b754e0f35290aad4a59c2343ae4f26f6aab1cf667fd224d560c23dbef722e6",
+      "rows": 3,
+      "notebook": "11",
+      "content": "Internal diagnostics of the three partitions",
+      "used_in": "Table S3"
+    },
+    "tables/tabs01.csv": {
+      "sha256": "e1e40f5c8539f734060347b99703b2fcaf5da72c089de0c9ebfdcc4105537c93",
+      "rows": 6,
+      "notebook": "11",
+      "content": "Weighting and aggregation of the errors",
+      "used_in": "Table S4"
+    },
+    "tables/tabs03.csv": {
+      "sha256": "cead89eb642fc422fbb096112a7ae3f8d9b8d319c406ee891d04e5c658692454",
+      "rows": 6,
+      "notebook": "11",
+      "content": "Model fitting choices by protocol",
+      "used_in": "Table S5"
+    },
+    "tables/tabs05.csv": {
+      "sha256": "51eb237f1a9a096debe456132e6a788529fa9be1bba89a2c5ab10054557704fc",
+      "rows": 32,
+      "notebook": "11",
+      "content": "Regional ensemble skill relative to damped persistence",
+      "used_in": "Table S9"
+    },
+    "tables/tabs07.csv": {
+      "sha256": "4aa7c272640f6455b3e13ba0b88f7f97c32518d3d8843c50d31f7877910186d6",
+      "rows": 40,
+      "notebook": "11",
+      "content": "Episode detection by region and station",
+      "used_in": "Table S10"
+    },
+    "tables/tabs08.csv": {
+      "sha256": "bf17ed50ac9ed735a169d13da73c1e4120a6f10ebe82a420eb6cb8a559f64e18",
+      "rows": 20,
+      "notebook": "11",
+      "content": "Scores and coverage of the empirical predictive distributions",
+      "used_in": "Table S11"
+    },
+    "tables/tabs06.csv": {
+      "sha256": "160c59be7e0b4f4aae2a28f0ae9879ea413793f511771e538c8852cb8db769ad",
+      "rows": 12,
+      "notebook": "11",
+      "content": "Adjusted regional detections by block length and family size",
+      "used_in": "Table S12"
+    },
+    "tables/tabs09.csv": {
+      "sha256": "5ab6c371b1ac7a5a3632dab3b57a9b8317e6da823005b9deb05a2a825a111b76",
+      "rows": 4,
+      "notebook": "11",
+      "content": "Stations and regions with complete external windows",
+      "used_in": "Table S13"
+    },
+    "numbers/descriptive_numbers.csv": {
+      "sha256": "0fa9e5a1bea29c514911c604e965a68a1b52da1703227be225fbe9c5e600a4d5",
+      "rows": 23,
+      "notebook": "98",
+      "content": "Descriptive quantities quoted in the text",
+      "used_in": "Text"
+    },
+    "numbers/observed_months_numbers.csv": {
+      "sha256": "23a0eefb12a0f361e68fca6123593260fdd9930d2bf541a1faf813ac7ed6f70c",
+      "rows": 33,
+      "notebook": "10",
+      "content": "Quantities of the observed-months regression quoted in the text",
+      "used_in": "Text"
+    }
+  }
+}

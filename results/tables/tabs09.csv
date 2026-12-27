@@ -1,0 +1,5 @@
+index,start_year,end_year,stations,regions,possible_sensor_issues
+SPEI,2016,2017,10,R02+R03+R06+R07+R08,0
+SPEI,2016,2022,1,R03,0
+SPI,2016,2017,42,R01+R02+R03+R04+R05+R06+R07+R08,0
+SPI,2016,2022,1,R03,0

@@ -1,0 +1,7 @@
+aggregation,definition,use
+Canonical,"Average regional mean squared errors within a configuration, take the root, then average across configurations",Main article comparison
+Pooled,Take the root of mean squared error over all forecast rows,Summary across all forecasts
+Mean test cell RMSE,Average the RMSE of the regional series and lead cells,Breakdowns by series and lead
+Mean validation cell RMSE,Average the cell RMSE within each validation block,Validation ranks and wins
+Mean entirely future series RMSE,Average RMSE across regional series with entirely future target windows,Regional regression in the decomposition
+Equal regional weights,Take the root of the equally weighted regional mean squared errors per configuration,Regional evaluation on common cases

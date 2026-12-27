@@ -1,0 +1,19 @@
+codigo,punto_obs,latitud,longitud,altitud,tipo_estacion
+SYN001,Synthetic station 1,-0.5,-79.75,100,Synthetic
+SYN002,Synthetic station 2,-0.5,-80.25,150,Synthetic
+SYN003,Synthetic station 3,-1.5,-79.75,200,Synthetic
+SYN004,Synthetic station 4,-1.5,-80.25,100,Synthetic
+SYN005,Synthetic station 5,-2.5,-79.75,150,Synthetic
+SYN006,Synthetic station 6,-2.5,-80.25,200,Synthetic
+SYN007,Synthetic station 7,-0.5,-78.25,2500,Synthetic
+SYN008,Synthetic station 8,-0.5,-78.75,2550,Synthetic
+SYN009,Synthetic station 9,-1.5,-78.25,2600,Synthetic
+SYN010,Synthetic station 10,-1.5,-78.75,2500,Synthetic
+SYN011,Synthetic station 11,-2.5,-78.25,2550,Synthetic
+SYN012,Synthetic station 12,-2.5,-78.75,2600,Synthetic
+SYN013,Synthetic station 13,-0.5,-76.75,400,Synthetic
+SYN014,Synthetic station 14,-0.5,-77.25,450,Synthetic
+SYN015,Synthetic station 15,-1.5,-76.75,500,Synthetic
+SYN016,Synthetic station 16,-1.5,-77.25,400,Synthetic
+SYN017,Synthetic station 17,-2.5,-76.75,450,Synthetic
+SYN018,Synthetic station 18,-2.5,-77.25,500,Synthetic

@@ -1,0 +1,192 @@
+{
+  "notice": "Synthetic data. The stations do not exist. The results have no scientific value and do not reproduce the article.",
+  "license": "CC BY 4.0",
+  "seed": 2026,
+  "routes": {
+    "corrected_curated_checkpoint": [
+      "corrected_curated_rain_spi",
+      "corrected_curated_rain_spei",
+      "corrected_curated_mean_temperature",
+      "corrected_curated_max_temperature",
+      "corrected_curated_min_temperature",
+      "station_metadata"
+    ],
+    "corrected_regional_context": [
+      "corrected_station_regions",
+      "climate_indices"
+    ]
+  },
+  "inputs": {
+    "corrected_curated_rain_spi": {
+      "path": "corrected/curated_rain_spi.parquet",
+      "format": "parquet",
+      "source": "Synthetic data. The stations do not exist. The results have no scientific value and do not reproduce the article.",
+      "units": "mm/month",
+      "rows": 372,
+      "columns": [
+        "month",
+        "SYN001",
+        "SYN002",
+        "SYN003",
+        "SYN004",
+        "SYN005",
+        "SYN006",
+        "SYN007",
+        "SYN008",
+        "SYN009",
+        "SYN010",
+        "SYN011",
+        "SYN012",
+        "SYN013",
+        "SYN014",
+        "SYN015",
+        "SYN016",
+        "SYN017",
+        "SYN018"
+      ],
+      "sha256": "bc6c3d2f83ebd90aca02e1e1835b1f72cc820b7b5d02be9ffb89b1d7e5d40a14"
+    },
+    "corrected_curated_rain_spei": {
+      "path": "corrected/curated_rain_spei.parquet",
+      "format": "parquet",
+      "source": "Synthetic data. The stations do not exist. The results have no scientific value and do not reproduce the article.",
+      "units": "mm/month",
+      "rows": 372,
+      "columns": [
+        "month",
+        "SYN001",
+        "SYN003",
+        "SYN005",
+        "SYN007",
+        "SYN009",
+        "SYN011",
+        "SYN013",
+        "SYN015",
+        "SYN017"
+      ],
+      "sha256": "e39090c793ef04e6b2773a434c31688b07b375c9ae5a3b07f08d83192dfdafc6"
+    },
+    "corrected_curated_mean_temperature": {
+      "path": "corrected/curated_mean_temperature.parquet",
+      "format": "parquet",
+      "source": "Synthetic data. The stations do not exist. The results have no scientific value and do not reproduce the article.",
+      "units": "Degrees Celsius",
+      "rows": 372,
+      "columns": [
+        "month",
+        "SYN001",
+        "SYN003",
+        "SYN005",
+        "SYN007",
+        "SYN009",
+        "SYN011",
+        "SYN013",
+        "SYN015",
+        "SYN017"
+      ],
+      "sha256": "88ab966b8304dad3ee22533ed3451d5f902d7800e100ac1a21588ab7c237a690"
+    },
+    "corrected_curated_max_temperature": {
+      "path": "corrected/curated_max_temperature.parquet",
+      "format": "parquet",
+      "source": "Synthetic data. The stations do not exist. The results have no scientific value and do not reproduce the article.",
+      "units": "Degrees Celsius",
+      "rows": 372,
+      "columns": [
+        "month",
+        "SYN001",
+        "SYN003",
+        "SYN005",
+        "SYN007",
+        "SYN009",
+        "SYN011",
+        "SYN013",
+        "SYN015",
+        "SYN017"
+      ],
+      "sha256": "f4ab1981c945731b211e6162cc1a9270dbf2293a266565c709e783ec9316b9e3"
+    },
+    "corrected_curated_min_temperature": {
+      "path": "corrected/curated_min_temperature.parquet",
+      "format": "parquet",
+      "source": "Synthetic data. The stations do not exist. The results have no scientific value and do not reproduce the article.",
+      "units": "Degrees Celsius",
+      "rows": 372,
+      "columns": [
+        "month",
+        "SYN001",
+        "SYN003",
+        "SYN005",
+        "SYN007",
+        "SYN009",
+        "SYN011",
+        "SYN013",
+        "SYN015",
+        "SYN017"
+      ],
+      "sha256": "6c539cbcc0e49f9e64211bf795f57512ad7aa3f99925a5fd107dca28ffdb8662"
+    },
+    "climate_indices": {
+      "path": "indices/climate_indices.parquet",
+      "format": "parquet",
+      "source": "Synthetic data. The stations do not exist. The results have no scientific value and do not reproduce the article.",
+      "units": "Index units",
+      "rows": 372,
+      "columns": [
+        "fecha",
+        "oni",
+        "nino12_ersstv5",
+        "nino34_ersstv5",
+        "soi",
+        "mei_v2",
+        "pdo",
+        "dmi",
+        "tna"
+      ],
+      "sha256": "4f4079e912c3baf20ac4d6c7975565ef5e9dbf5897510ea7df925b2ce89564e6"
+    },
+    "station_metadata": {
+      "path": "observations/station_metadata.csv",
+      "format": "csv",
+      "source": "Synthetic data. The stations do not exist. The results have no scientific value and do not reproduce the article.",
+      "units": "Degrees and meters",
+      "rows": 18,
+      "columns": [
+        "codigo",
+        "punto_obs",
+        "latitud",
+        "longitud",
+        "altitud",
+        "tipo_estacion"
+      ],
+      "sha256": "126ba30debc2fe55bcb0648daf3dbc3bee2987f8aa9d8288977120838d9202cc"
+    },
+    "corrected_station_regions": {
+      "path": "corrected/station_regions.parquet",
+      "format": "parquet",
+      "source": "Synthetic data. The stations do not exist. The results have no scientific value and do not reproduce the article.",
+      "units": "Degrees and meters",
+      "rows": 27,
+      "columns": [
+        "station",
+        "latitude",
+        "longitude",
+        "elevation",
+        "station_name",
+        "station_type",
+        "index",
+        "region",
+        "assignment",
+        "affinity_confidence",
+        "uncertain_region",
+        "affinity_region",
+        "centroid_distance",
+        "second_centroid_distance",
+        "affinity_margin",
+        "outside_reference_domain",
+        "matches_direct_region"
+      ],
+      "sha256": "4a648dd5f2306f834d1b574e9cc6f1c2354f3133bd240408a6eaea99fbd7df19"
+    }
+  }
+}

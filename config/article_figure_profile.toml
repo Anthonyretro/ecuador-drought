@@ -1,0 +1,62 @@
+# Print profile of the article figures.
+[export]
+formats = ["pdf", "png"]
+dpi = 300
+single_column_mm = 90
+intermediate_mm = 140
+double_column_mm = 190
+font_family = "DejaVu Sans"
+font_size = 8.1
+label_size = 8.2
+panel_size = 9.2
+line_width = 1.15
+background = "#FFFFFF"
+missing = "#D9D9D9"
+sequential = "cividis"
+diverging = "PuOr"
+
+[regions]
+R1 = { color = "#0072B2", marker = "o" }
+R2 = { color = "#E69F00", marker = "s" }
+R3 = { color = "#009E73", marker = "^" }
+R4 = { color = "#CC79A7", marker = "D" }
+R5 = { color = "#000000", marker = "P" }
+R6 = { color = "#56B4E9", marker = "v" }
+R7 = { color = "#D55E00", marker = "X" }
+R8 = { color = "#F0E442", marker = "p" }
+
+[roles]
+climatology = { color = "#535353", marker = "s", line = ":" }
+persistence = { color = "#7B7B7B", marker = "^", line = "--" }
+damped_persistence = { color = "#202020", marker = "D", line = "-." }
+nominal_individual = { color = "#D55E00", marker = "v", line = "--" }
+nominal_ensemble = { color = "#0072B2", marker = "o", line = "-" }
+
+[base_models]
+sarima = { color = "#CC79A7", marker = "D", hatch = "/", line = "-." }
+random_forest = { color = "#56B4E9", marker = "P", hatch = ".", line = ":" }
+catboost = { color = "#E69F00", marker = "v", hatch = "-", line = "--" }
+lightgbm = { color = "#009E73", marker = "X", hatch = "|", line = "-" }
+lstm = { color = "#665191", marker = "<", hatch = "x", line = "-." }
+
+[periods]
+selection = { color = "#BB5419", marker = "o", hatch = "/" }
+confirmation = { color = "#006C9F", marker = "s", hatch = "." }
+
+[panels]
+ensemble_contrasts = ["E5", "lightgbm", "E1"]
+ensemble_weights = "E5"
+climate_permutation_groups = ["target_history", "one_month_history", "all_climate"]
+climate_atlas_lead = 6
+local_effect_curves = 4
+
+# Counts checked against the daily-to-monthly observation audit.
+[observation_screening]
+rain_daily_qc = 193
+rain_after_exclusion = 192
+
+# Graphical abstract, 130 mm wide with a 5:2 ratio, as a vector PDF and a lossless TIFF.
+[graphical_abstract]
+formats = ["pdf", "tiff"]
+dpi = 600
+min_width_px = 1328

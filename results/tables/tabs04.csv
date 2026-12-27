@@ -1,0 +1,8 @@
+component,information,scope
+Observation processing,1985–2015,Retrospective homogenization and gap filling
+Index distributions,1985–2015,Reference fit uses full observation record
+Regional standardization,Through December 2010,Fit using the training-period regional series
+Global benchmark,Expanding validation,Training target ends before the accumulation embargo
+Confirmatory comparison,Chronological selection,Training ends before both the embargo and the first issue date
+Climate indices,Archived NOAA series,Registered predictor lags relative to issue or target date
+Predictive distributions,Selection residuals,Regional residual support precedes confirmation

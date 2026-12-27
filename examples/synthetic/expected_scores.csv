@@ -1,0 +1,9 @@
+regime,model,mae,bias,cases,months,rmse,skill
+none,climatology,0.85433,0.403102,360,60,1.031436,-0.089523
+none,damped_persistence,0.812798,0.332513,360,60,0.98824,0.0
+none,persistence,1.002299,-0.041386,360,60,1.252105,-0.604593
+none,random_forest,0.878193,0.547239,360,60,1.076475,-0.186363
+partial,climatology,0.944943,0.584249,1080,60,1.150809,-4.297417
+partial,damped_persistence,0.456498,0.111944,1080,60,0.592184,0.0
+partial,persistence,0.455885,0.011342,1080,60,0.622649,-0.093745
+partial,random_forest,0.431251,0.208157,1080,60,0.554257,0.105781
